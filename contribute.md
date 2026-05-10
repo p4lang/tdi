@@ -1,5 +1,5 @@
 <!--
-SPDX-FileCopyrightText: 2021 Sayan Bandyopadhyay
+SPDX-FileCopyrightText: 2021 Intel Corporation
 
 SPDX-License-Identifier: Apache-2.0
 -->
