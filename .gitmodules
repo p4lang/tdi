@@ -1,3 +1,7 @@
+# SPDX-FileCopyrightText: 2021 Intel Corporation
+#
+# SPDX-License-Identifier: Apache-2.0
+
 [submodule "third-party/target-utils"]
 	path = third-party/target-utils
 	url = https://github.com/p4lang/target-utils.git
